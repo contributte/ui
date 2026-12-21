@@ -3,7 +3,7 @@ includes:
 
 parameters:
 	level: 9
-	phpVersion: 80200
+	phpVersion: 80300
 
 	scanDirectories:
 		- src
@@ -14,6 +14,3 @@ parameters:
 	paths:
 		- src
 		- .docs
-
-	ignoreErrors:
-		- '#Parameter \#1 \$callbacks of static method Nette\\Utils\\Arrays::invoke\(\) expects#'
